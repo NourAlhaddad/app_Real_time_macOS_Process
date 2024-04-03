@@ -1,0 +1,46 @@
+# =========================
+# Rust / Cargo
+# =========================
+/target/
+**/*.rs.bk
+
+# Cargo lock (ignore for libraries, keep for binaries)
+# Uncomment if this becomes a library
+# Cargo.lock
+
+# =========================
+# macOS
+# =========================
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# macOS metadata
+Icon?
+._*
+
+# =========================
+# Editor / IDE
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# =========================
+# Logs & runtime files
+# =========================
+*.log
+
+# =========================
+# Debug / profiling output
+# =========================
+perf.data
+perf.data.old
+
+# =========================
+# Temporary files
+# =========================
+tmp/
+temp/
